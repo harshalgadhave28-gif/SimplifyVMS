@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "cypress": "^14.4.1"
+  },
+  "scripts": {
+    "cypress:open": "cypress open"
+  },
+  "devDependencies": {
+    "@4tw/cypress-drag-drop": "^2.3.0",
+    "cypress-file-upload": "^5.0.8",
+    "cypress-iframe": "^1.0.1",
+    "cypress-mochawesome-reporter": "^4.0.0",
+    "cypress-xpath": "^2.0.1"
+  }
+}

@@ -1,0 +1,41 @@
+inter system testing example
+1)WhatsApp status:-
+ when we are uploading status it gives us various options like select from gallery,
+ or select from documents it redirect us to other web or application
+
+2)Instagram story:-
+ when we are uploading story on Instagram it gives us options like chose from gallery,
+ WhatsApp, twitter, etc it redirect us on that page
+
+3)payment :-
+ when we buy any product from amazon it redirect us on goggle pay for payment 
+
+4) tracking:-
+ if we buy some things online then it application gives us live location of that 
+ delivery when we click on that it redirect map location
+
+5)education:-
+ when user is on baap company web and he select about education it redirect us on 
+ education web
+
+6)Paytm:-
+ when user is on Paytm and he select movie ticket he redirect on another web for 
+ selecting ticket 
+ 
+ 7)pay money notification:-
+ when user pay money in any application it gives notification or redirect us on
+ history 
+
+ 8)money control notification:-
+ when user select notification of money control it redirect us on allocation or
+ select any stock it redirect us on broker
+
+ 9)simplify vms:-
+  when we click on select image it gives us option of select from files, gallery
+
+ 10)hotstar:-
+  when the match timer is over it gives us payment option and it redirect us on 
+  google pay or phone pay
+ 
+
+ 
