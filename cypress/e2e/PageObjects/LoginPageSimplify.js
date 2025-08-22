@@ -37,6 +37,7 @@ class Login{
     ClickSubm(){
         cy.get(".btn_skyblue.btn_verify.m_0.w-100").click()
     }
+    
 }
 
 export default Login;

@@ -47,6 +47,15 @@ describe('Login Page', () => {
     cy.get("span[class='color_gray_113 cursor'] u").should('have.text','Try logging in').click()
   })
 
+  // login with invalid passwords 
+  it('Simplify login page with invalid data',()=>{
+    let int2 =new Login();
+    int2.SetUsername("admin2");
+    int2.SetPassword("admin@simplify");
+    int2.ClickSubmit();
+  })
+
+
   // login page with valid data 
   it('Simplify Login page',()=>{
     const lnt=new Login();
@@ -54,6 +63,10 @@ describe('Login Page', () => {
     lnt.SetPassword("Admin@Simplify"); 
     lnt.ClickSubmit();
   })
+
+
   // invalid data
 
 })
+
+export default Login
