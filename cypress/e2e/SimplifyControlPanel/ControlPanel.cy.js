@@ -8,11 +8,13 @@ Cypress.on('uncaught:exception', (err, runnable) => {
 
 describe('Control Panel', () => {
   beforeEach(() => {
-    cy.visit('https://qa-account.simplifysandbox.net/');
-    const lnt=new Login();
-    lnt.SetUsername("admin");
-    lnt.SetPassword("Admin@Simplify"); 
-    lnt.ClickSubmit(); 
+    // cy.visit('https://qa-account.simplifysandbox.net/');
+    // const lnt=new Login();
+    // lnt.SetUsername("admin");
+    // lnt.SetPassword("Admin@Simplify"); 
+    // lnt.ClickSubmit(); 
+      cy.login("admin","Admin@Simplify");
+
     });
 
    // this tast case is for creating client 
@@ -110,14 +112,15 @@ describe('Control Panel', () => {
          cy.wrap($dates[randomIndex1]).click();
 
          // program type
-      //  cy.get('#select2 > .ng-select-container').click();
-      //  cy.contains('#a0dc6771584c-0 > .ng-option-label','SELF-SERVICE').click();
-      //  cy.get('.btn.btn_primary.mt-4.mr-3').click();
+       cy.get('#select2 > .ng-select-container').click();
+       cy.get('[class="ng-option ng-option-marked ng-star-inserted"]').click();
+       cy.get('.btn.btn_primary.mt-4.mr-3').click();
+       cy.get('.btn_secondary').click();
       })
        })
 
       // bulk upload data 
-      it.only('bulk upload data',()=>{
+      it('bulk upload data',()=>{
          cy.get(':nth-child(6) > .nested-menu-item').click();
          cy.get("h3[class='fs-18 font_w_bold mb-0'] span").should('contain','Upload');
          cy.get('.text-primary.font-weight-medium.cursor-pointer').click()
@@ -126,10 +129,7 @@ describe('Control Panel', () => {
          cy.get("span[class='fs_14 mt-2'] span:nth-child(1)").attachFile(image2).wait(5000);
          cy.get("button[type='submit']").click();
 
+         
       })
-
-
-
-
 
 })

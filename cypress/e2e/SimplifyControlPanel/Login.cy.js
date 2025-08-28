@@ -64,7 +64,6 @@ describe('Login Page', () => {
     lnt.ClickSubmit();
   })
 
-
   // invalid data
 
 })

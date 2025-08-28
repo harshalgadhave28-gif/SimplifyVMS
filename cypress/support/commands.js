@@ -41,3 +41,22 @@ Cypress.Commands.add('clickLink', (label) => {
 })
 
 
+Cypress.Commands.add("login",(username,password)=>{
+  cy.visit("https://qa-account.simplifysandbox.net/");
+  cy.get("input[placeholder='Enter Your Email Address Or Username']").type(username)
+  cy.get("input[placeholder='Enter Your Password']").type(password)
+  cy.get(".btn_skyblue.w-100.align-items-center").click();
+});
+
+Cypress.Commands.add("logout",()=>{
+  cy.get(".text-white.fs_12").click({force:true}).
+  cy.get(".action_item.text-start").click();
+  cy.get(".button.yes.text-center.cursor.color_white_original").click();
+});
+
+Cypress.Commands.add("SelectRandomDate",($dates)=>{
+  const totaldates= $dates.length;
+  const randomdate = Math.floor(Math.random()*totaldates);
+  cy.wrap($dates.eq(randomdate)).click();
+})
+

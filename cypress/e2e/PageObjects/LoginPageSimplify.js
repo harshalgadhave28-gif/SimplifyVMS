@@ -4,7 +4,7 @@ class Login{
     // loginusername="input[placeholder='Enter Your Email Address Or Username']";
     // loginpassword="input[placeholder='Enter Your Password']";
 
-
+    // methods 
     SetUsername(username){
         cy.get("input[placeholder='Enter Your Email Address Or Username']").type(username)
 
@@ -36,6 +36,18 @@ class Login{
 
     ClickSubm(){
         cy.get(".btn_skyblue.btn_verify.m_0.w-100").click()
+    }
+
+    CalenderName() {
+    const words=["Team", "projrct", "holiday", "event", "work", "schedule", "shift", "planer"];
+    const randomwords = words[Math.floor(Math.random() * words.length)];
+    return `${randomwords} Calendar`;    
+    }
+
+    HoliTitle(){
+        const title=["Diwali","occational","Specail","Trip","Paid"];
+        const randomt= title[Math.floor(Math.random ()* title.length)]
+        return `${randomt} Holiday`;
     }
     
 }
