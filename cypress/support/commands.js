@@ -60,3 +60,10 @@ Cypress.Commands.add("SelectRandomDate",($dates)=>{
   cy.wrap($dates.eq(randomdate)).click();
 })
 
+Cypress.Commands.add('selectRandomOption', (dropdownSelector, optionSelector = "div[role='option']") => {
+  cy.get(dropdownSelector).click();
+  cy.get(optionSelector).then($options => {
+    cy.wrap($options[Cypress._.random($options.length - 1)]).click();
+  });
+  
+});

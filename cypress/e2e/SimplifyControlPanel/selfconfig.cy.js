@@ -130,7 +130,6 @@ cy.get('.p-datepicker-group').then($dates=>{
   cy.SelectRandomDate($dates);
 })
 
-
 // holiday title          
 // cy.get(':nth-child(2) > #name').click()
 const titleHoli = new Login();
@@ -138,10 +137,9 @@ const titles= titleHoli.HoliTitle();
 cy.get(':nth-child(2) > #name').clear().type(titles)
 cy.get('.btn.btn-primary.px-3').click();
 cy.get('.btn.btn_success.bg_success.m_0.ng-star-inserted').click();
+
+
 })
 
 
   })
-
-
-  
