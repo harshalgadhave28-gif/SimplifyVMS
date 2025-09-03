@@ -9,5 +9,6 @@ describe('Rate', () => {
   it('Create Rate',()=>{
     cy.get(':nth-child(9) > .d-flex > .px-2').click();
     cy.get(':nth-child(5) > .sub-item > .mt-2 > .nested-menu-item > .d-flex').click();
+    
 })
 })
