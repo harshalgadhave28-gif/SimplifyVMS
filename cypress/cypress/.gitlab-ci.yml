@@ -1,0 +1,15 @@
+stages:
+  - test
+
+cypress-e2e-tests:
+  image: cypress/base:18.16.0
+  stage: test
+  script:
+    - npm ci
+    - npx cypress run --browser chrome
+  artifacts:
+    when: always
+    paths:
+      - cypress/videos/**/*
+      - cypress/screenshots/**/*
+    expire_in: 1 week

@@ -49,7 +49,20 @@ class Login{
         const randomt= title[Math.floor(Math.random ()* title.length)]
         return `${randomt} Holiday`;
     }
+
+    FirstName(){
+        let fist=["sam","camran","nick","champ","stany","rinu","nick","pream"];
+        const FirstNamesss= fist[Math.floor(Math.random()* fist.length)]
+        return `${FirstNamesss}`;
+    }
+
+    LastName(){
+        let last=["champ","green","mat","hanrry","ronaldo","patil","patil2","future"];
+        const lasts= last[Math.floor(Math.random ()* last.length)]
+        return `${lasts}`
+    }
     
 }
 
 export default Login;
+
