@@ -61,6 +61,14 @@ class Login{
         const lasts= last[Math.floor(Math.random ()* last.length)]
         return `${lasts}`
     }
+
+    RateNames(){
+        let rat=["standard rate"," Rate for overtime","Rate for others","Rate for Weekend"]
+        const rats= rat[Math.floor(Math.random ()*rat.length)];
+        return `${rats}`
+    }
+
+    
     
 }
 
