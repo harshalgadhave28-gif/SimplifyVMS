@@ -67,9 +67,11 @@ class Login{
         const rats= rat[Math.floor(Math.random ()*rat.length)];
         return `${rats}`
     }
-
-    
-    
+    RateConfig(){
+        let con= ["Rate Config for overtime","Rate config for jobs", "Rate config for weekends"]
+        const configrs= con [Math.floor(Math.random ()*con.length)];
+        return `${configrs}`
+    }
 }
 
 export default Login;
