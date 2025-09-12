@@ -66,11 +66,16 @@ Cypress.Commands.add('selectRandomOption', (dropdownSelector, optionSelector = "
     cy.wrap($options[Cypress._.random($options.length - 1)]).click();
   });
 
-
   Cypress.Commands.add('uniqueEmail', () => {
   const email = `harshalgadhave37+${Date.now()}@gmail.com`;
   return cy.wrap(email);  
 });
+
+Cypress.Commands.add('codesn',()=>{
+  const codeE= Math.floor(Math.random()*1000).toString();
+  return cy.wrap(codeE);
+})
+
 
 
 });

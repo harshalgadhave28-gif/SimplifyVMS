@@ -72,6 +72,20 @@ class Login{
         const configrs= con [Math.floor(Math.random ()*con.length)];
         return `${configrs}`
     }
+    qualification(){
+        let qualific =["Bca","Mca","12th","Intern","enginnering","teacher","doctor"];
+        let quali= qualific[Math.floor(Math.random()*qualific.length)];
+        return `${quali} qualifications`
+    }
+    JobTitle(){
+        let jobtitles=["developers","Java Dev","QA","BA","Teacher","It Empoly"];
+       const skills = ["Java","Support","System","UI","UX","Fullstack","Operations"];
+        let jobsn= jobtitles[Math.floor(Math.random()*jobtitles.length)];
+        let skillsn= skills[Math.floor(Math.random()*skills.length)];
+        return`${jobsn} ${skillsn} jobtitles`
+
+    }
+
 }
 
 export default Login;
