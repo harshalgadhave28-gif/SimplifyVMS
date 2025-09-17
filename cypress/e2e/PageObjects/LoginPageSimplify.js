@@ -84,7 +84,13 @@ class Login{
         let skillsn= skills[Math.floor(Math.random()*skills.length)];
         return`${jobsn} ${skillsn} jobtitles`
     }
-    
+    SowTemplate(){
+        let sowtemp=["Fix total Area","all Area","My Area","Sow Temp","Default Temp"];
+        let sotemp=["Plan","Work","Flow","Data","Tech","Ops","Base","Core","Task"]
+        let spwt=sowtemp[Math.floor(Math.random()*sowtemp.length)];
+        let spwtt=sotemp[Math.floor(Math.random()*sotemp.length)];
+        return`${spwt} ${spwtt} Template`
+    }
 
 }
 

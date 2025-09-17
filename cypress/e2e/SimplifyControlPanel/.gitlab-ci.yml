@@ -1,0 +1,29 @@
+stages:
+
+  - test
+ 
+cypress-e2e:
+
+  image: cypress/included:13.9.0   # Cypress Docker image with browsers
+
+  stage: test
+
+  script:
+
+    - npm ci   # clean install dependencies
+
+    - npm run test
+
+  artifacts:
+
+    when: always
+
+    paths:
+
+      - cypress/videos/**/*.mp4
+
+      - cypress/screenshots/**/*.png
+
+    expire_in: 1 week
+
+ 
