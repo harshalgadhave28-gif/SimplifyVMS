@@ -83,8 +83,8 @@ class Login{
         let jobsn= jobtitles[Math.floor(Math.random()*jobtitles.length)];
         let skillsn= skills[Math.floor(Math.random()*skills.length)];
         return`${jobsn} ${skillsn} jobtitles`
-
     }
+    
 
 }
 

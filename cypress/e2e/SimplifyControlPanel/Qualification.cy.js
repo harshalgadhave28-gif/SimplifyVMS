@@ -37,12 +37,36 @@ describe('Job', () => {
     const uniqueTitle = titlees.JobTitle(); 
     cy.get('.w_100 > #Title').type(uniqueTitle); // e.g., "Lorin Calinox"
     
-    cy.codesn().then((code) => {
-  cy.log(code);
-  cy.get('.w_100 > .form-group > #Title').type(code);
-});
+    // JOB CODE 
+      const codeE= Math.floor(Math.random()*10000).toString();
+      cy.get('.w_100 > .form-group > #Title').type(codeE);
 
+     // hirarchys 
+     cy.get('.mb-1 > .checkbox_wrapper_17 > label.ng-tns-c505596211-4').click();
+     cy.get('.col-md-4 > .mt_8 > #labor > .ng-select-container').click()
+    cy.selectRandomOption(
+        ':nth-child(4) > #labor > .ng-select-container'
+    )
 
+    // submission limit 
+    const submissionk= Math.floor(Math.random()*10).toString();
+    cy.get('#submissionLimit').type(submissionk);
+
+    // Distribution type
+    cy.selectRandomOption(
+        ':nth-child(21) > :nth-child(1) > .ng-select-searchable > .ng-select-container'
+    )
+
+    // distribution method 
+    cy.selectRandomOption(
+        '#distributeType > .ng-select-container'
+    )
+
+    // primary hirarchys 
+    cy.selectRandomOption(
+        '.col-md-4 > .mt_8 > #labor > .ng-select-container'
+    )
+    cy.get('.border_bottom > .btn').click();        
   })
 
 })
