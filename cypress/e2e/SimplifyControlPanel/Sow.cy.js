@@ -27,6 +27,6 @@ describe('Sows', () => {
     cy.get('.p_12 > .btn').click();
 
     cy.get('.border_bottom > .btn').wait(9000).click();
-    
+      
   })
 })
